@@ -48,7 +48,7 @@ $ElScriptDeJava=
 	if (bandera==1){alert('campos incompletos');return false;}
 /*Verifica si algun campo de captura se encuentra vacio*/					
 
-	ajax.open('POST', 'lib/php/".$nombreFormulario."Mysql.php', true);
+	ajax.open('POST', 'lib/php/CRUD_".$nombreFormulario.".php', true);
 	ajax.onreadystatechange=function(){
 								if (ajax.readyState==4)	{
 														alert(ajax.responseText);

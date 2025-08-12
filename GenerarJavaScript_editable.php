@@ -70,7 +70,7 @@ $GenerarJavaScript_editable=
 	/*RETORNA FALSO SI EL IDENTIFICADOR SE ENCUENTRA VACIO*/
 	
 	
-		ajax.open('POST', 'lib/php/".$nombreFormulario."Mysql_CRUD.php', true);
+		ajax.open('POST', 'lib/php/CRUD_".$nombreFormulario.".php', true);
 		ajax.onreadystatechange=function(){
 									if (ajax.readyState==4)	{
 															alert(ajax.responseText);
@@ -104,7 +104,7 @@ $GenerarJavaScript_editable=
 	/*RETORNA FALSO SI EL IDENTIFICADOR SE ENCUENTRA VACIO*/
 	
 	
-		ajax.open('POST', 'lib/php/".$nombreFormulario."Mysql_CRUD.php', true);
+		ajax.open('POST', 'lib/php/CRUD_".$nombreFormulario.".php', true);
 		ajax.onreadystatechange=function(){
 									if (ajax.readyState==4)	{
 															alert(ajax.responseText);
@@ -144,7 +144,7 @@ $GenerarJavaScript_editable=
 	/*RETORNA FALSO SI EL IDENTIFICADOR SE ENCUENTRA VACIO*/
 	
 	
-		ajax.open('POST', 'lib/php/".$nombreFormulario."Mysql_CRUD.php', true);
+		ajax.open('POST', 'lib/php/CRUD_".$nombreFormulario.".php', true);
 		ajax.onreadystatechange=function(){
 									if (ajax.readyState==4)	{
 															//alert(ajax.responseText);

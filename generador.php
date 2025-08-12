@@ -184,6 +184,7 @@ $instaForm='
 	<li><div name="divResultado"  id="divResultado" style="display:block;">divResultado</div></li>
 	</body>
 	</html>
+	'.$nombreFormulario.'
 	</textarea>
 ';
 }

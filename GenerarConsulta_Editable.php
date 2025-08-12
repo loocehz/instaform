@@ -200,7 +200,7 @@ echo "</textarea>";
 echo "<textarea cols='200' rows='50'>";
 echo "$GenerarScript_editablePHP";
 echo "</textarea>";
-$archivo=fopen("ver_$nombreTabla.php","a+");
+$archivo=fopen("F_$nombreTabla.php","a+");
  fwrite($archivo,$GenerarConsultaSoloLectura);
  fclose($archivo);
  }
